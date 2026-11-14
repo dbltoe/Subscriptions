@@ -1,6 +1,6 @@
 # Subscriptions
 
-Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v3 · by My Zen Cart Host (dbltoe)
+Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
 
 Sell anything your customers buy again and again as a subscription, with renewals by an emailed pay link that works with every payment module.
 
@@ -184,7 +184,7 @@ Copy the two `english` folders inside the plugin (`catalog/includes/languages/en
 
 Upload the new version folder beside the old one, then click **Upgrade** in Plugin Manager. Your settings and subscriptions are kept, and the settings' wording is refreshed. When the upgrade is done you can delete the old version folder.
 
-**Version 1.0.3** moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront, in the settings, in the data or in the emails.
+**Version 1.0.3** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront, in the settings, in the data or in the emails.
 
 ## Uninstalling
 
@@ -221,8 +221,8 @@ Support is through the plugin's thread on the Zen Cart forum (https://www.zen-ca
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 1.0.3 moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 1.0.3 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 
-Subscriptions is free software under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Subscriptions is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
