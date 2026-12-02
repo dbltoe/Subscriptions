@@ -1,10 +1,11 @@
 # Changelog
 
-## [1.0.3] - 2026-11-11
+## [1.0.3] - 2026-12-02
 
 ### Changed
 
 - **readme.html is replaced by README.md.** The ReadMe button in Plugin Manager opens it inside the admin, for superusers only, in its own window (`index.php?cmd=subscriptions_readme`); it is no longer a public file under `zc_plugins/`. The same README.md is at the root of the download.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 Nothing changes on the storefront, in the settings, in the data or in the emails.
 

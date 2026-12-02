@@ -3,7 +3,7 @@ Subscriptions -- changelog
 
 v1.0.3
 ------
-Released 2026-11-11.
+Released 2026-12-02.
 
 - Changed: readme.html is replaced by README.md. The ReadMe button in
   Plugin Manager opens it inside the admin, for superusers only, in its
@@ -11,6 +11,7 @@ Released 2026-11-11.
 - No storefront, settings, data or email change.
 - Upgrade in Plugin Manager: put the v1.0.3 folder beside the old one
   and click Upgrade. Your settings and subscriptions are kept.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 v1.0.2
 ------
