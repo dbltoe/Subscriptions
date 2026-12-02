@@ -1,6 +1,6 @@
 # Subscriptions
 
-Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Sell anything your customers buy again and again as a subscription, with renewals by an emailed pay link that works with every payment module.
 

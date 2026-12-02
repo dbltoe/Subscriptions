@@ -79,7 +79,7 @@ return [
         . 'their subscriptions from My Account. Renewals are emailed as a pay link that works with '
         . 'any payment module.'
         . $subsLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // Plugins Library id, assigned 2026-10-06 (the listing's first number was
     // 2265). Unquoted: the Library's packaging only rewrites a bare integer.
     'pluginId' => 2463,
