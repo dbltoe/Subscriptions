@@ -83,7 +83,7 @@ return [
     // Plugins Library id, assigned 2026-10-06 (the listing's first number was
     // 2265). Unquoted: the Library's packaging only rewrites a bare integer.
     'pluginId' => 2463,
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $subsGithubUrl,
     'pluginGroups' => [],
