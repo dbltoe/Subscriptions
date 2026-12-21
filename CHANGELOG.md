@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.4] - 2026-12-20
+
+### Changed
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+
+No other changes.
+
+Upgrade in Plugin Manager: upload the v1.0.4 folder beside the old one, click Upgrade, then Upgrade again on the confirmation screen. Your settings and subscriptions are kept.
+
 ## [1.0.3] - 2026-12-02
 
 ### Changed
@@ -55,6 +65,7 @@ The first release: subscriptions with pay-link renewals, for Zen Cart 1.5.8 thro
 - Admin actions: Skip Next Delivery, Pause / Resume, Change Date (the next delivery) and Cancel Subscription with an optional reason, each optionally confirmed to the customer by the same email they'd get doing it themselves. The admin's changes obey the same rules as the customer's and are recorded with the admin's name.
 - The admin page shows when the scheduler last ran (and warns when it has stopped), the cron command to set it up, and a Run Renewals Now button.
 
+[1.0.4]: https://github.com/dbltoe/Subscriptions/releases/tag/v1.0.4
 [1.0.3]: https://github.com/dbltoe/Subscriptions/releases/tag/v1.0.3
 [1.0.2]: https://github.com/dbltoe/Subscriptions/releases/tag/v1.0.2
 [1.0.1]: https://github.com/dbltoe/Subscriptions/releases/tag/v1.0.1

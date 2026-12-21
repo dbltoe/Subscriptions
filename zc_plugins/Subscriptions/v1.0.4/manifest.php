@@ -71,7 +71,7 @@ $subsLinks = '<div style="margin:10px 0 0;padding:0 0 0 ' . $subsGap . '">'
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.3',
+    'pluginVersion' => 'v1.0.4',
     'pluginName' => 'Subscriptions',
     'pluginDescription' =>
         'Sell products as subscriptions. Customers choose a one-time purchase or a delivery '
@@ -83,7 +83,7 @@ return [
     // Plugins Library id, assigned 2026-10-06 (the listing's first number was
     // 2265). Unquoted: the Library's packaging only rewrites a bare integer.
     'pluginId' => 2463,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $subsGithubUrl,
     'pluginGroups' => [],

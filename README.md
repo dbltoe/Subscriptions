@@ -1,6 +1,6 @@
 # Subscriptions
 
-Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.0.4 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Sell anything your customers buy again and again as a subscription, with renewals by an emailed pay link that works with every payment module.
 
@@ -27,7 +27,7 @@ It changes no core file and no template file. The delivery choice is an ordinary
 
 ## Installing
 
-1. Upload the `zc_plugins/Subscriptions` folder from this package into your store's `zc_plugins` folder, so you have `zc_plugins/Subscriptions/v1.0.3/manifest.php`.
+1. Upload the `zc_plugins/Subscriptions` folder from this package into your store's `zc_plugins` folder, so you have `zc_plugins/Subscriptions/v1.0.4/manifest.php`.
 2. In the admin, go to **Modules > Plugin Manager**, select **Subscriptions** and click **Install**.
 3. Set up the scheduler (next section).
 4. Check the settings under **Configuration > Subscriptions**, especially **Subscription Terms**.
@@ -164,7 +164,7 @@ Because each renewal is a normal checkout, this plugin works with every payment 
 
 ## Customizing
 
-- **My Subscriptions page**: copy `zc_plugins/Subscriptions/v1.0.3/catalog/includes/templates/default/templates/tpl_account_subscriptions_default.php` to `includes/templates/YOUR_TEMPLATE/templates/` and edit the copy. Your copy wins.
+- **My Subscriptions page**: copy `zc_plugins/Subscriptions/v1.0.4/catalog/includes/templates/default/templates/tpl_account_subscriptions_default.php` to `includes/templates/YOUR_TEMPLATE/templates/` and edit the copy. Your copy wins.
 - **Wording**: every customer-facing word is in the plugin's `catalog/includes/languages/english/extra_definitions/lang.subscriptions.php`, and the admin's in `admin/includes/languages/english/extra_definitions/lang.subscriptions.php`.
 - **The option name**: rename *Delivery* in the Option Name Manager if you'd rather call it something else.
 - **The account link**: it's added after the newsletters link on My Account. A template that already links to `main_page=account_subscriptions` is left alone.

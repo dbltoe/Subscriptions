@@ -1,6 +1,16 @@
 Subscriptions -- changelog
 ==========================
 
+v1.0.4
+------
+Released 2026-12-20.
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the
+  manifest's list of supported versions.
+- No other changes.
+- Upgrade in Plugin Manager: put the v1.0.4 folder beside the old one
+  and click Upgrade. Your settings and subscriptions are kept.
+
 v1.0.3
 ------
 Released 2026-12-02.
